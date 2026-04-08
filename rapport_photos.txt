@@ -1,0 +1,32 @@
+Rapport des photos - Yearbook
+
+Total étudiants trouvés: 26
+
+ID	Prénom Nom	Role	Floutage	Photo
+--------------------------------------------------------------------------------
+65280	Harry Potter	2	False	OK
+68407	Ronald Weasley	0	True	OK
+64413	Hermione Granger	1	False	OK
+67382	Albus Wulfric	0	False	OK
+69227	Rubeus Hagrid	0	False	OK
+61068	Neville Longbottom	0	True	OK
+67597	Fred Weasley	0	False	OK
+67452	George Weasley	0	False	OK
+62807	Ginevra Molly	0	False	OK
+64462	Dean Thomas	0	False	OK
+69073	Seamus Finnigan	0	False	OK
+65918	Lily Potter	0	False	OK
+63490	James Potter	0	True	OK
+65781	Sirius Black	0	True	OK
+63068	Remus Lupin	0	False	OK
+61001	Peter Pettigrew	0	False	OK
+69224	Percy Weasley	0	False	OK
+62924	Charles Weasley	0	False	OK
+65955	Lee Jordan	0	True	OK
+63837	Oliver Wood	0	True	OK
+66240	Angelina Johnson	0	True	OK
+66280	Katie Bell	0	False	OK
+67554	Alicia Spinnet	0	False	OK
+62562	Lavender Brown	0	False	OK
+67339	Parvati Patil	0	False	OK
+61076	Romilda Vane	0	True	OK
